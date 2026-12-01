@@ -1,0 +1,13 @@
+# Roes & Co. — robots.txt
+# https://roesco.vercel.app/
+
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://roesco.vercel.app/sitemap.xml
+
+# Common bad paths
+Disallow: /*.json$
+Disallow: /_next/
+Disallow: /api/
